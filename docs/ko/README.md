@@ -61,6 +61,7 @@
 - [Kling AI](https://www.klingai.com/) — 글이나 이미지로 짧은 영상을 만들고 참조 자료로 움직임을 지정할 수 있다.
 - [Veo](https://deepmind.google/models/veo/) — 글로 설명하거나 참조 이미지를 넣으면 소리가 담긴 짧은 영상을 만든다.
 - [Descript](https://www.descript.com/) — 녹음을 텍스트로 변환하고 그 텍스트를 수정해 오디오나 영상을 편집한다.
+- [LobbyClip](https://www.lobbyclip.com/) — 사진 두 장으로 호텔 로비 스타일의 듀오 영상을 만들며, 레이아웃 미리보기는 무료이고 MP4 생성은 유료입니다.
 
 ## 생산성 및 자동화
 

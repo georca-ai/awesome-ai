@@ -61,6 +61,7 @@ Official links for AI tools, grouped by what they do.
 - [Kling AI](https://www.klingai.com/) — Make a clip from text or a still image, with references to guide the motion.
 - [Veo](https://deepmind.google/models/veo/) — Generate video with sound from a prompt or reference image.
 - [Descript](https://www.descript.com/) — Edit a transcript to cut the corresponding audio or video.
+- [LobbyClip](https://www.lobbyclip.com/) — Combine two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation.
 
 ## Productivity and automation
 

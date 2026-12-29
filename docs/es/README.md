@@ -61,6 +61,7 @@ Herramientas de IA agrupadas por lo que hacen, con enlaces oficiales.
 - [Kling AI](https://www.klingai.com/) — Crea vídeos cortos a partir de texto o imágenes y usa referencias para marcar el movimiento.
 - [Veo](https://deepmind.google/models/veo/) — Crea vídeos con sonido a partir de una descripción o una imagen de referencia.
 - [Descript](https://www.descript.com/) — Transcribe grabaciones y edita audio o vídeo modificando la transcripción.
+- [LobbyClip](https://www.lobbyclip.com/) — Combina dos fotos en vídeos de dúo en un vestíbulo de hotel, con vistas previas gratuitas y generación de MP4 de pago.
 
 ## Productividad y automatización
 
