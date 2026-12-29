@@ -54,6 +54,7 @@
     "dify": "Créez des applications d’IA avec des flux qui recherchent des informations dans vos propres bases de connaissances.",
     "flowise": "Reliez des modèles et des outils dans un éditeur visuel pour créer des agents d’IA.",
     "browser-use": "Utilisez une bibliothèque Python pour automatiser la lecture de pages et la saisie de formulaires dans un navigateur.",
-    "manus": "Confiez-lui une recherche sur le web et retrouvez les résultats dans un rapport."
+    "manus": "Confiez-lui une recherche sur le web et retrouvez les résultats dans un rapport.",
+    "lobbyclip": "Combinez deux photos en vidéos de duo dans un hall d’hôtel, avec aperçu gratuit de la mise en page et génération MP4 payante."
   }
 }

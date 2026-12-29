@@ -61,6 +61,7 @@
 - [Kling AI](https://www.klingai.com/) — テキストや静止画から動画を作り、参考素材で動きを指定できる。
 - [Veo](https://deepmind.google/models/veo/) — 文章や参考画像から音声付きの短い動画を作れる。
 - [Descript](https://www.descript.com/) — 録音を書き起こし、そのテキストを編集して音声や動画をカットする。
+- [LobbyClip](https://www.lobbyclip.com/) — 2枚の写真からホテルのロビー風のペア動画を作成でき、レイアウトのプレビューは無料、MP4生成は有料です。
 
 ## 業務効率化と自動化
 

@@ -54,6 +54,7 @@
     "dify": "KI-Anwendungen mit Abläufen erstellen, die Informationen aus eigenen Wissensdatenbanken abrufen.",
     "flowise": "Modelle und Werkzeuge in einem visuellen Editor verbinden, um KI-Agenten zu erstellen.",
     "browser-use": "Mit einer Python-Bibliothek Browseraufgaben wie das Lesen von Seiten und Ausfüllen von Formularen automatisieren.",
-    "manus": "Eine Webrecherche in Auftrag geben und die Ergebnisse als Bericht erhalten."
+    "manus": "Eine Webrecherche in Auftrag geben und die Ergebnisse als Bericht erhalten.",
+    "lobbyclip": "Erstellt aus zwei Fotos Duo-Videos in einer Hotellobby, mit kostenlosen Layout-Vorschauen und kostenpflichtiger MP4-Erstellung."
   }
 }

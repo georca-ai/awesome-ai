@@ -61,6 +61,7 @@
 - [Kling AI](https://www.klingai.com/) — 用文字或图片做短片，也可以用参考素材指定动作。
 - [Veo](https://deepmind.google/models/veo/) — 输入一段描述或给一张参考图，生成带声音的短片。
 - [Descript](https://www.descript.com/) — 改逐字稿就能剪音视频，删掉一段文字，对应片段也会剪掉。
+- [LobbyClip](https://www.lobbyclip.com/) — 将两张照片合成酒店大厅双人短视频，布局预览免费，MP4 生成付费。
 
 ## 生产力与自动化
 

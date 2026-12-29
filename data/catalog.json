@@ -308,6 +308,12 @@
       "name": "Manus",
       "url": "https://manus.im/",
       "category": "automation"
+    },
+    {
+      "id": "lobbyclip",
+      "name": "LobbyClip",
+      "url": "https://www.lobbyclip.com/",
+      "category": "media"
     }
   ]
 }

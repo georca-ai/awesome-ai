@@ -54,6 +54,7 @@
     "dify": "Crea aplicaciones de IA con flujos que recuperan información de tus propias bases de conocimiento.",
     "flowise": "Conecta modelos y herramientas en un editor visual para crear agentes de IA.",
     "browser-use": "Usa una biblioteca de Python para automatizar tareas del navegador como leer páginas y rellenar formularios.",
-    "manus": "Encárgale una búsqueda en la web y recibe los resultados en un informe."
+    "manus": "Encárgale una búsqueda en la web y recibe los resultados en un informe.",
+    "lobbyclip": "Combina dos fotos en vídeos de dúo en un vestíbulo de hotel, con vistas previas gratuitas y generación de MP4 de pago."
   }
 }

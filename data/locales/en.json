@@ -54,6 +54,7 @@
     "dify": "Build an AI app that can look up information in your own knowledge base.",
     "flowise": "Wire up models and tools on a canvas to build an agent.",
     "browser-use": "A Python library for browser tasks such as reading pages and filling out forms.",
-    "manus": "Hand off web research and get the findings back as a report."
+    "manus": "Hand off web research and get the findings back as a report.",
+    "lobbyclip": "Combine two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation."
   }
 }

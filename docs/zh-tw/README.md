@@ -61,6 +61,7 @@
 - [Kling AI](https://www.klingai.com/) — 用文字或圖片做短片，也可以用參考素材指定動作。
 - [Veo](https://deepmind.google/models/veo/) — 給一段描述或一張參考圖，就能產生有聲短片。
 - [Descript](https://www.descript.com/) — 轉錄錄音，透過修改逐字稿剪輯音訊或影片。
+- [LobbyClip](https://www.lobbyclip.com/) — 將兩張照片合成飯店大廳雙人短影片，版面預覽免費，MP4 生成需付費。
 
 ## 生產力與自動化
 

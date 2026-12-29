@@ -61,6 +61,7 @@ Des outils d’IA classés par usage, avec leurs liens officiels.
 - [Kling AI](https://www.klingai.com/) — Créez un clip à partir d’un texte ou d’une image, puis guidez le mouvement à l’aide de références.
 - [Veo](https://deepmind.google/models/veo/) — Créez des vidéos sonores à partir d’une description ou d’une image de référence.
 - [Descript](https://www.descript.com/) — Transcrivez des enregistrements et montez l’audio ou la vidéo en modifiant la transcription.
+- [LobbyClip](https://www.lobbyclip.com/) — Combinez deux photos en vidéos de duo dans un hall d’hôtel, avec aperçu gratuit de la mise en page et génération MP4 payante.
 
 ## Productivité et automatisation
 

@@ -61,6 +61,7 @@ KI-Werkzeuge nach Einsatzgebiet, jeweils mit einem offiziellen Link.
 - [Kling AI](https://www.klingai.com/) — Aus Text oder Bildern kurze Videos erstellen und Bewegungen mit Vorlagen vorgeben.
 - [Veo](https://deepmind.google/models/veo/) — Mit einer Beschreibung oder einem Referenzbild kurze Videos mit Ton erstellen.
 - [Descript](https://www.descript.com/) — Aufnahmen transkribieren und Audio oder Video durch Änderungen am Transkript schneiden.
+- [LobbyClip](https://www.lobbyclip.com/) — Erstellt aus zwei Fotos Duo-Videos in einer Hotellobby, mit kostenlosen Layout-Vorschauen und kostenpflichtiger MP4-Erstellung.
 
 ## Produktivität und Automatisierung
 
