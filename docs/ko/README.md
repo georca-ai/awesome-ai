@@ -58,6 +58,7 @@
 - [Whisper](https://github.com/openai/whisper) — 오픈 소스 음성 모델을 사용해 녹음 파일을 로컬에서 전사할 수 있습니다.
 - [ElevenLabs](https://elevenlabs.io/) — 대본을 내레이션으로 변환하고 더빙 음성을 만들 수 있습니다.
 - [Runway](https://runway.com/) — 텍스트 프롬프트나 정지 이미지로 짧은 동영상을 만들 수 있습니다.
+- [GenPlenty](https://genplenty.com/) — 제품 사진으로 짧은 영상을 만들고 생성 전에 예상 크레딧 사용량을 확인하세요.
 - [Kling AI](https://www.klingai.com/) — 글이나 이미지로 짧은 영상을 만들고 참조 자료로 움직임을 지정할 수 있다.
 - [Veo](https://deepmind.google/models/veo/) — 글로 설명하거나 참조 이미지를 넣으면 소리가 담긴 짧은 영상을 만든다.
 - [Descript](https://www.descript.com/) — 녹음을 텍스트로 변환하고 그 텍스트를 수정해 오디오나 영상을 편집한다.

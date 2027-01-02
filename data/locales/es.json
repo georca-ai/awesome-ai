@@ -45,6 +45,7 @@
     "whisper": "Transcribe grabaciones de forma local con un modelo de voz de código abierto.",
     "elevenlabs": "Convierte guiones en narraciones habladas y produce audio doblado.",
     "runway": "Genera clips de vídeo a partir de indicaciones de texto o imágenes fijas.",
+    "genplenty": "Convierte una foto de producto en un vídeo corto y consulta el coste en créditos antes de generarlo.",
     "kling": "Crea vídeos cortos a partir de texto o imágenes y usa referencias para marcar el movimiento.",
     "veo": "Crea vídeos con sonido a partir de una descripción o una imagen de referencia.",
     "descript": "Transcribe grabaciones y edita audio o vídeo modificando la transcripción.",

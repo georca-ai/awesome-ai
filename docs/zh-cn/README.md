@@ -58,6 +58,7 @@
 - [Whisper](https://github.com/openai/whisper) — 在本地把录音转成文字。
 - [ElevenLabs](https://elevenlabs.io/) — 把稿子读成旁白，也能做配音。
 - [Runway](https://runway.com/) — 用一句描述或一张静态图做短片。
+- [GenPlenty](https://genplenty.com/) — 把商品照片做成短视频，生成前可查看预计消耗的积分。
 - [Kling AI](https://www.klingai.com/) — 用文字或图片做短片，也可以用参考素材指定动作。
 - [Veo](https://deepmind.google/models/veo/) — 输入一段描述或给一张参考图，生成带声音的短片。
 - [Descript](https://www.descript.com/) — 改逐字稿就能剪音视频，删掉一段文字，对应片段也会剪掉。

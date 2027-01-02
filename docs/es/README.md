@@ -58,6 +58,7 @@ Herramientas de IA agrupadas por lo que hacen, con enlaces oficiales.
 - [Whisper](https://github.com/openai/whisper) — Transcribe grabaciones de forma local con un modelo de voz de código abierto.
 - [ElevenLabs](https://elevenlabs.io/) — Convierte guiones en narraciones habladas y produce audio doblado.
 - [Runway](https://runway.com/) — Genera clips de vídeo a partir de indicaciones de texto o imágenes fijas.
+- [GenPlenty](https://genplenty.com/) — Convierte una foto de producto en un vídeo corto y consulta el coste en créditos antes de generarlo.
 - [Kling AI](https://www.klingai.com/) — Crea vídeos cortos a partir de texto o imágenes y usa referencias para marcar el movimiento.
 - [Veo](https://deepmind.google/models/veo/) — Crea vídeos con sonido a partir de una descripción o una imagen de referencia.
 - [Descript](https://www.descript.com/) — Transcribe grabaciones y edita audio o vídeo modificando la transcripción.

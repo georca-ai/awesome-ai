@@ -58,6 +58,7 @@ KI-Werkzeuge nach Einsatzgebiet, jeweils mit einem offiziellen Link.
 - [Whisper](https://github.com/openai/whisper) — Transkribiere Aufnahmen lokal mit einem quelloffenen Spracherkennungsmodell.
 - [ElevenLabs](https://elevenlabs.io/) — Verwandle Skripte in gesprochene Kommentare und erstelle synchronisierte Tonspuren.
 - [Runway](https://runway.com/) — Erstelle kurze Videoclips aus Textanweisungen oder Standbildern.
+- [GenPlenty](https://genplenty.com/) — Erstelle aus einem Produktfoto ein kurzes Video und prüfe vorab, wie viele Credits du dafür brauchst.
 - [Kling AI](https://www.klingai.com/) — Aus Text oder Bildern kurze Videos erstellen und Bewegungen mit Vorlagen vorgeben.
 - [Veo](https://deepmind.google/models/veo/) — Mit einer Beschreibung oder einem Referenzbild kurze Videos mit Ton erstellen.
 - [Descript](https://www.descript.com/) — Aufnahmen transkribieren und Audio oder Video durch Änderungen am Transkript schneiden.

@@ -58,6 +58,7 @@ Official links for AI tools, grouped by what they do.
 - [Whisper](https://github.com/openai/whisper) — Turn a recording into text locally with an open-source speech model.
 - [ElevenLabs](https://elevenlabs.io/) — Turn scripts into spoken narration and produce dubbed audio.
 - [Runway](https://runway.com/) — Generate short video clips from text prompts or still images.
+- [GenPlenty](https://genplenty.com/) — Turn a product photo into a short video and check the credit cost before rendering.
 - [Kling AI](https://www.klingai.com/) — Make a clip from text or a still image, with references to guide the motion.
 - [Veo](https://deepmind.google/models/veo/) — Generate video with sound from a prompt or reference image.
 - [Descript](https://www.descript.com/) — Edit a transcript to cut the corresponding audio or video.

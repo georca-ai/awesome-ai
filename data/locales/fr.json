@@ -45,6 +45,7 @@
     "whisper": "Transcrivez des enregistrements en local avec un modèle de reconnaissance vocale open source.",
     "elevenlabs": "Transformez des scripts en voix off et produisez des pistes doublées.",
     "runway": "Générez de courts clips vidéo à partir de consignes textuelles ou d’images fixes.",
+    "genplenty": "Transformez une photo de produit en courte vidéo et vérifiez le coût en crédits avant de lancer la génération.",
     "kling": "Créez un clip à partir d’un texte ou d’une image, puis guidez le mouvement à l’aide de références.",
     "veo": "Créez des vidéos sonores à partir d’une description ou d’une image de référence.",
     "descript": "Transcrivez des enregistrements et montez l’audio ou la vidéo en modifiant la transcription.",

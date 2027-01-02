@@ -58,6 +58,7 @@
 - [Whisper](https://github.com/openai/whisper) — 用開源語音模型在本機轉錄錄音。
 - [ElevenLabs](https://elevenlabs.io/) — 將文稿轉成旁白，並製作配音音軌。
 - [Runway](https://runway.com/) — 用文字提示或靜態圖片生成短影片片段。
+- [GenPlenty](https://genplenty.com/) — 將商品照片製作成短片，生成前可查看預估點數。
 - [Kling AI](https://www.klingai.com/) — 用文字或圖片做短片，也可以用參考素材指定動作。
 - [Veo](https://deepmind.google/models/veo/) — 給一段描述或一張參考圖，就能產生有聲短片。
 - [Descript](https://www.descript.com/) — 轉錄錄音，透過修改逐字稿剪輯音訊或影片。
