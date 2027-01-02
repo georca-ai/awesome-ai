@@ -45,6 +45,7 @@
     "whisper": "Transkribiere Aufnahmen lokal mit einem quelloffenen Spracherkennungsmodell.",
     "elevenlabs": "Verwandle Skripte in gesprochene Kommentare und erstelle synchronisierte Tonspuren.",
     "runway": "Erstelle kurze Videoclips aus Textanweisungen oder Standbildern.",
+    "genplenty": "Erstelle aus einem Produktfoto ein kurzes Video und prüfe vorab, wie viele Credits du dafür brauchst.",
     "kling": "Aus Text oder Bildern kurze Videos erstellen und Bewegungen mit Vorlagen vorgeben.",
     "veo": "Mit einer Beschreibung oder einem Referenzbild kurze Videos mit Ton erstellen.",
     "descript": "Aufnahmen transkribieren und Audio oder Video durch Änderungen am Transkript schneiden.",

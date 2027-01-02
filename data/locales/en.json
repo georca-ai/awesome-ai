@@ -45,6 +45,7 @@
     "whisper": "Turn a recording into text locally with an open-source speech model.",
     "elevenlabs": "Turn scripts into spoken narration and produce dubbed audio.",
     "runway": "Generate short video clips from text prompts or still images.",
+    "genplenty": "Turn a product photo into a short video and check the credit cost before rendering.",
     "kling": "Make a clip from text or a still image, with references to guide the motion.",
     "veo": "Generate video with sound from a prompt or reference image.",
     "descript": "Edit a transcript to cut the corresponding audio or video.",

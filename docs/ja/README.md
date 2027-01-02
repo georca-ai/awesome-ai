@@ -58,6 +58,7 @@
 - [Whisper](https://github.com/openai/whisper) — オープンソースの音声モデルで録音をローカルに文字起こしする。
 - [ElevenLabs](https://elevenlabs.io/) — 台本からナレーションを作り、吹き替え音声を制作する。
 - [Runway](https://runway.com/) — テキストの指示や静止画をもとに短い動画を作る。
+- [GenPlenty](https://genplenty.com/) — 商品写真から短い動画を作成し、生成前に必要なクレジットの目安を確認できます。
 - [Kling AI](https://www.klingai.com/) — テキストや静止画から動画を作り、参考素材で動きを指定できる。
 - [Veo](https://deepmind.google/models/veo/) — 文章や参考画像から音声付きの短い動画を作れる。
 - [Descript](https://www.descript.com/) — 録音を書き起こし、そのテキストを編集して音声や動画をカットする。

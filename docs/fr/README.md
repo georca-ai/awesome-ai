@@ -58,6 +58,7 @@ Des outils d’IA classés par usage, avec leurs liens officiels.
 - [Whisper](https://github.com/openai/whisper) — Transcrivez des enregistrements en local avec un modèle de reconnaissance vocale open source.
 - [ElevenLabs](https://elevenlabs.io/) — Transformez des scripts en voix off et produisez des pistes doublées.
 - [Runway](https://runway.com/) — Générez de courts clips vidéo à partir de consignes textuelles ou d’images fixes.
+- [GenPlenty](https://genplenty.com/) — Transformez une photo de produit en courte vidéo et vérifiez le coût en crédits avant de lancer la génération.
 - [Kling AI](https://www.klingai.com/) — Créez un clip à partir d’un texte ou d’une image, puis guidez le mouvement à l’aide de références.
 - [Veo](https://deepmind.google/models/veo/) — Créez des vidéos sonores à partir d’une description ou d’une image de référence.
 - [Descript](https://www.descript.com/) — Transcrivez des enregistrements et montez l’audio ou la vidéo en modifiant la transcription.

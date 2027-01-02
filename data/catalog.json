@@ -250,6 +250,12 @@
       "category": "media"
     },
     {
+      "id": "genplenty",
+      "name": "GenPlenty",
+      "url": "https://genplenty.com/",
+      "category": "media"
+    },
+    {
       "id": "kling",
       "name": "Kling AI",
       "url": "https://www.klingai.com/",
